@@ -20,7 +20,7 @@ All analyses were conducted in R version 4.5.2. Scripts are numbered according t
 - `01_data_cleaning.R` – Data preparation, cohort construction for the four procedures, variable derivation, hospital-volume calculation, and application of the study eligibility criteria.
 - `02a_colon.R` – Mortality modelling, threshold estimation, bootstrap analyses, and sensitivity analyses for colon cancer resection.
 - `02b_rectal.R` – Mortality modelling, threshold estimation, bootstrap analyses, sensitivity analyses, and comparison with the national policy benchmark for deep rectal resection.
-- `02c_lung.R` – Mortality modelling, threshold estimation, bootstrap analyses, sensitivity analyses, and comparison with the cantonal policy benchmark for anatomical lung resection.
+- `02c_lung.R` – Mortality modelling, threshold estimation, bootstrap analyses, sensitivity analyses, and comparison with the cantonal policy benchmark for lobectomy, bilobectomy or pneumonectomy.
 - `02d_cystectomy.R` – Mortality modelling, threshold estimation, bootstrap analyses, sensitivity and influence analyses, and comparison with the national policy benchmark for cystectomy.
 - `03_results_and_figures.R` – Compilation of results across the four cohorts and generation of manuscript tables and figures.
 - `README.md` – Repository overview, usage information, and data-availability statement.
