@@ -4,7 +4,7 @@ This repository contains the R code used for cohort construction, hospital-volum
 
 The code includes:
 
-- Construction of four nationwide cohorts of adults undergoing elective cancer surgery (colon resection, deep rectal resection, anatomical lung resection, and cystectomy)
+- Construction of four nationwide cohorts of adults undergoing elective cancer surgery (colon resection, deep rectal resection, lobectomy, bilobectomy or pneumonectomy, and cystectomy)
 - Hierarchical logistic models of mortality in hospital or within 90 days after discharge, with standardised mortality curves by annual hospital volume
 - Implementation and comparison of two mortality-based threshold criteria: reference-risk thresholds and statistical plateau thresholds
 - Hospital-level cluster bootstrap analyses of threshold and patient-classification uncertainty
